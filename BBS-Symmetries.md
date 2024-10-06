@@ -2,9 +2,8 @@ The **Balanced Blended Space (BBS) Framework** is founded on deep symmetries tha
 
 Our goal is to create a universal theoretical framework (BBS) that can formally describe any possible communication path within Combinative Reality, and base it on the BBS framework. We propose to do so by identifying deep symmetries that serve as organizing principles for the framework. BBS constructs a coordinate system with two fundamental symmetries as its axes. 
 
-1. **Reality Domain Axis** The juxtaposition of virtual and physical reality. These two realities are separated by their underlying basic components:  atom vs number.  
-2. **Interaction Realm Axis** The relationship between Intelligence and Space.  Intelligence utilizes Space to transmit information, while also acting upon Space to modify configurations and bring about change. Here we also can differentiate between concrete and abstract  
-
+1. **Reality Domain Axis:** The juxtaposition of virtual and physical reality. These two realities are separated by their underlying basic components:  atom vs number.  
+2. **Interaction-Realm Axis:** This axis defines the relationship between Intelligence and Space. Space encompasses the concrete elements of reality, such as physical objects and digital information, with which Intelligence interacts.  Intelligence, requiring abstraction, forms abstract concepts about Space to observe and manipulate it, generating new ideas, solving problems, and creating meaning.
 
 Two core symmetries define BBS: the distinction between domain pairs with no overlapping elements, such as the atomic versus bit-based granularity that differentiates **physical** and **virtual** realities, and the fundamental separation of **Space** from **Intelligence**, which distinguishes the concrete from the symbolic.
 
