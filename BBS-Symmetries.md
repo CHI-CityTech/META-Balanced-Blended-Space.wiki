@@ -29,7 +29,7 @@ A critical feature of BBS is the concept of mediation pathways, the channels thr
 
 The symmetry of mediation pathways ensures that information can be transferred seamlessly between these domains. For instance, a physical object can be represented as digital data in a virtual environment, and conversely, virtual data can be projected or embodied within physical reality through augmented reality or other interfaces. The mediation pathway between these spaces maintains the integrity of the original information, allowing for the blending of virtual and physical realities.
 
-## 4. Symmetry of Space and Time
+## 4. Symmetry of Distance
 Another key aspect of the BBS framework is the space-time symmetry that spans both the physical and virtual domains. In both contexts, space refers to the environment in which objects are located and interact, while time represents the sequential order of events or actions.
 
 Space in the BBS framework is not limited to physical dimensions but extends to conceptual and virtual dimensions, where objects, data, or concepts are arranged relative to one another. In the virtual domain, space can be represented through Cartesian coordinates in three-dimensional environments, while conceptual space operates through relationships between ideas, concepts, and data.
