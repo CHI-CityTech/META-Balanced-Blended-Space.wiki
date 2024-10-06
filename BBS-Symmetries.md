@@ -2,11 +2,11 @@ The **Balanced Blended Space (BBS) Framework** is founded on deep symmetries tha
 
 Our goal is to create a universal theoretical framework (BBS) that can formally describe any possible communication path within Combinative Reality, and base it on the BBS framework. We propose to do so by identifying deep symmetries that serve as organizing principles for the framework. BBS constructs a coordinate system with two fundamental symmetries as its axes. 
 
+## Constructing the Coordinate System
+
 
 1. **Reality-Domain Axis:** This axis defines the distinction between virtual and physical reality.  These two realities, while coexisting within Combinative Reality, are differentiated by their underlying components: the virtual realm is built upon numbers, while the physical realm is built upon atoms. Each reality has its own unique properties and affordances. The exclusivity of each domain can be demonstrated in that the virtual realm is described as a set of numbers, which is a concept.  Atoms are concrete.  Whereas one can rearrange atoms in such a way as to create an environment within which these numbers live, the numbers are not the physical environment itself. 
 2. **Interaction-Realm Axis:** This axis defines the relationship between Intelligence and Space. Space encompasses the concrete elements of reality, such as physical objects and digital information, with which Intelligence interacts.  Intelligence, requiring abstraction, forms abstract concepts about Space to observe and manipulate it, generating new ideas, solving problems, and creating meaning.
-
-Two core symmetries define BBS: the distinction between domain pairs with no overlapping elements, such as the atomic versus bit-based granularity that differentiates **physical** and **virtual** realities, and the fundamental separation of **Space** from **Intelligence**, which distinguishes the concrete from the symbolic.
 
 **Physical** and **Virtual** realities are distinct realms, each defined by their underlying structures. The **physical** realm is composed of atoms, the tangible building blocks of matter governed by the laws of physics, which shape the world we experience through our senses. In contrast, the **virtual** realm is composed of numbers—specifically binary code—that form digital information, governed by the laws of information theory. These two realms, atomic and numeric, represent fundamentally different ways of organizing and experiencing reality, preventing any direct overlap between them.
 
