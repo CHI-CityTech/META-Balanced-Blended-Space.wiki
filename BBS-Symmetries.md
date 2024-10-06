@@ -1,8 +1,14 @@
 The **Balanced Blended Space (BBS) Framework** is founded on deep symmetries that span **physical**, **virtual**, and **conceptual** spaces, as well as between the **cognitive** and **computational** intelligences that navigate them.
 
+Our goal is to create a universal theoretical framework (BBS) that can formally describe any possible communication path within Combinative Reality, and base it on the BBS framework. We propose to do so by identifying deep symmetries that serve as organizing principles for the framework. BBS constructs a coordinate system with two fundamental symmetries as its axes. 
+
+1. **Reality Domain Axis** The juxtaposition of virtual and physical reality. These two realities are separated by their underlying basic components:  atom vs number.  
+2. **Interaction Realm Axis** The relationship between Intelligence and Space.  Intelligence utilizes Space to transmit information, while also acting upon Space to modify configurations and bring about change. Here we also can differentiate between concrete and abstract  
+
+
 Two core symmetries define BBS: the distinction between domain pairs with no overlapping elements, such as the atomic versus bit-based granularity that differentiates **physical** and **virtual** realities, and the fundamental separation of **Space** from **Intelligence**, which distinguishes the concrete from the symbolic.
 
-**Physical** and **virtual** realities are distinct realms, each defined by their underlying structures. The **physical** realm is composed of atoms, the tangible building blocks of matter governed by the laws of physics, which shape the world we experience through our senses. In contrast, the **virtual** realm is composed of numbers—specifically binary code—that form digital information, governed by the laws of information theory. These two realms, atomic and numeric, represent fundamentally different ways of organizing and experiencing reality, preventing any direct overlap between them.
+**Physical** and **Virtual** realities are distinct realms, each defined by their underlying structures. The **physical** realm is composed of atoms, the tangible building blocks of matter governed by the laws of physics, which shape the world we experience through our senses. In contrast, the **virtual** realm is composed of numbers—specifically binary code—that form digital information, governed by the laws of information theory. These two realms, atomic and numeric, represent fundamentally different ways of organizing and experiencing reality, preventing any direct overlap between them.
 
 Similarly, **Space** and **Intelligence** exist as separate entities, distinguished by their roles in shaping reality. **Space** encompasses the environments in which objects and agents exist and interact, while **Intelligence** refers to the capacity of agents to perceive, process, and effect change within those spaces. **Space** provides the context for interaction, while **Intelligence** offers the agency to interpret and transform it. Despite their interplay, these two realms remain distinct: **Space** offers structure, and **Intelligence** offers agency.
 
