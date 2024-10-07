@@ -4,7 +4,6 @@ Our goal is to create a universal theoretical framework (BBS) that can formally 
 
 ## Constructing the Coordinate System
 
-
 1. **Reality-Domain Axis:** This axis defines the distinction between virtual and physical reality.  These two realities, while coexisting within Combinative Reality, are differentiated by their underlying components: the virtual realm is built upon numbers, while the physical realm is built upon atoms. Each reality has its own unique properties and affordances. The exclusivity of each domain can be demonstrated in that the virtual realm is described as a set of numbers, which is a concept.  Atoms are concrete.  Whereas one can rearrange atoms in such a way as to create an environment within which these numbers live, the numbers are not the physical environment itself. 
 2. **Interaction-Realm Axis:** This axis defines the relationship between Intelligence and Space. Space encompasses the concrete elements of reality, such as physical objects and digital information, with which Intelligence interacts.  Intelligence, requiring abstraction, forms abstract concepts about Space to observe and manipulate it, generating new ideas, solving problems, and creating meaning.
 
