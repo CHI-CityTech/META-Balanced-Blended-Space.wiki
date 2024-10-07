@@ -1,0 +1,1 @@
+This chart shows the dependencies between various projects in the BBS Meta-project.
