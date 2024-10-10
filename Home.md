@@ -1,6 +1,7 @@
 Welcome to the Balanced-Blended-Space wiki!
 
-The Balanced Blended Space (BBS) meta-project aims to 
+The Balanced Blended Space (BBS) meta-project aims to develop a universal framework for integrating physical, virtual, and conceptual realities, using a formal syntax to model interactions and engineering systems to test these hypotheses through collaborative, multidisciplinary projects.
+
 
 ## **Goals**
 * Create a universal theoretical framework for [Combinative Reality](https://github.com/CHI-CityTech/Balanced-Blended-Space/wiki/Combinative-Reality), capable of describing any possible communication interaction within the system,
@@ -26,9 +27,4 @@ The Balanced Blended Space (BBS) meta-project aims to
 
 [White Paper: _Proposing a Universal Theoretical Framework for Combinative Reality_](https://docs.google.com/document/d/1lyaBRiBdI23r-EPh8EnUysyBFcz8EEhFu75HbGGA2s8/edit?usp=sharing)
 
-<figure>
-  <img src="https://github.com/CHI-CityTech/Balanced-Blended-Space/blob/main/diagrams/BBS_Metaproject_Configuration_diagram_2024-10-05.png" alt="Image description" width = "1000">
-<br>
-  <figcaption>This is the image caption.</figcaption>
-</figure>
 
