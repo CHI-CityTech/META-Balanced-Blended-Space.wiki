@@ -21,7 +21,7 @@ The Balanced Blended Space (BBS) meta-project aims to develop a universal framew
 
 
 
-
+[Overall Meta-Project Proposal](
 
 [Balanced Blended Space Website](https://sites.google.com/view/balancedblendedspace/home)
 
