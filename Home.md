@@ -1,11 +1,11 @@
 Welcome to the Balanced-Blended-Space wiki!
 
-The Balanced Blended Space (BBS) meta-project aims to develop a universal framework for integrating physical, virtual, and conceptual realities, using a formal syntax to model interactions and engineering systems to test these hypotheses through collaborative, multidisciplinary projects.
+The Balanced Blended Space (BBS) meta-project aims to develop a universal framework for integrating physical, virtual, and conceptual realities, using a formal [syntax](https://github.com/CHI-CityTech/Balanced-Blended-Space/wiki/BBS-Syntax) to model interactions and engineering systems to test these hypotheses through collaborative, multidisciplinary projects.
 
 
 ## **Goals**
 * Create a universal theoretical framework for [Combinative Reality](https://github.com/CHI-CityTech/Balanced-Blended-Space/wiki/Combinative-Reality), capable of describing any possible communication interaction within the system,
-* Develop a syntax capable of formally describing these interactions
+* Develop a [syntax](https://github.com/CHI-CityTech/Balanced-Blended-Space/wiki/BBS-Syntax) capable of formally describing these interactions
 * Test the applicability of the framework by creating a Blended Reality Performance System
 * Use the Performing Arts as a test environment and create content specifically designed to test BBS assumptions
 * Provide research and development activities for students, who can contribute meaningfully to the overall project.
