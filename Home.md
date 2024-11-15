@@ -20,9 +20,6 @@ The Balanced Blended Space (BBS) meta-project aims to develop a universal framew
 * **Medium, not the Message:** Agnostic about the information itself: Concerned with the channel of information
 
 
-
-[Overall Meta-Project Proposal](
-
 [Balanced Blended Space Website](https://sites.google.com/view/balancedblendedspace/home)
 
 [White Paper: _Proposing a Universal Theoretical Framework for Combinative Reality_](https://docs.google.com/document/d/1lyaBRiBdI23r-EPh8EnUysyBFcz8EEhFu75HbGGA2s8/edit?usp=sharing)
